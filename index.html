@@ -57,4 +57,29 @@ footer{border-top:1px solid var(--line);padding:28px 0 46px;color:var(--mut);fon
 <p><a href="README.md">README (CAT · ENG)</a> · <a href="LICENSE">LICENSE (AGPL-3.0-only)</a> · <a href="https://github.com/subi2/guaitaCalc">github.com/subi2/guaitaCalc</a></p></div>
 <footer><div class="wrap"><div class="fb"><img class="ico" src="icon.svg" alt="">Guaita Apps · SBS BIM Consulting 2026</div>
 <p>© SBS BiM Consulting, Jordi Subirós · Llicència / License: <a href="https://www.gnu.org/licenses/agpl-3.0.html">AGPL-3.0-only</a></p>
-<p>Guaita Apps es distribueix «tal com és», sense cap garantia. Les eines estan pensades desde la recerca i com a suport tècnic i educatiu; la verificació dels resultats i la responsabilitat derivada del seu ús recauen únicament sobre l'usuari final.<br><em>Guaita Apps is distributed “as is”, without any warranty. The tools are designed from research and as technical and educational support; verification of the results and responsibility arising from their use rest solely with the end user.</em></p></div></footer></body></html>
+<p>Guaita Apps es distribueix «tal com és», sense cap garantia. Les eines estan pensades desde la recerca i com a suport tècnic i educatiu; la verificació dels resultats i la responsabilitat derivada del seu ús recauen únicament sobre l'usuari final.<br><em>Guaita Apps is distributed “as is”, without any warranty. The tools are designed from research and as technical and educational support; verification of the results and responsibility arising from their use rest solely with the end user.</em></p></div><p class="gc-nota" style="font-size:.8rem;line-height:1.5;opacity:.8;max-width:78ch;margin:1.2rem 0 0">Aquesta pàgina compta visites i clics amb <a href="https://www.goatcounter.com" target="_blank" rel="noopener noreferrer" style="color:inherit">GoatCounter</a>, sense galetes i sense desar la teva IP (<a href="https://guaitaapps.goatcounter.com/" target="_blank" rel="noopener noreferrer" style="color:inherit">estadístiques públiques</a>). L'app no porta cap comptador.<br><span lang="en">This page counts visits and clicks with <a href="https://www.goatcounter.com" target="_blank" rel="noopener noreferrer" style="color:inherit">GoatCounter</a>, with no cookies and without storing your IP (<a href="https://guaitaapps.goatcounter.com/" target="_blank" rel="noopener noreferrer" style="color:inherit">public statistics</a>). The app carries no counter.</span></p>
+</footer><script>
+/* Estadístiques de visites (GoatCounter): només a la pàgina publicada, mai en una còpia local ni dins l'app. */
+(function(){
+  if(location.hostname!=="subi2.github.io")return;
+  var EINA="guaitaCalc",g=document.createElement("script");
+  g.async=true;g.src="https://gc.zgo.at/count.js";g.setAttribute("data-goatcounter","https://guaitaapps.goatcounter.com/count");document.head.appendChild(g);
+  document.addEventListener("click",function(e){
+    var a=e.target.closest&&e.target.closest("a[href]"),u,p,t,l,n;
+    if(!a||!window.goatcounter||!window.goatcounter.count)return;
+    u=a.href;p=decodeURIComponent(a.pathname||"");
+    if(/github\.com\/subi2/i.test(u))t=/SPONSORS/i.test(u)?"patrocini":"codi";
+    else if(a.hostname!==location.hostname||a.pathname===location.pathname)return;
+    else if(/SPONSORS/i.test(p))t="patrocini";
+    else if(/(HLP|ajuda|help)[^/]*\.html$/i.test(p))t="ajuda";
+    else if(a.hasAttribute("download"))t="descarrega";
+    else if(/(pageCAT|pagesENG)\/index\.html$/.test(p)&&/^(guaitaFitxers|guaitaGBxml|guaitaCO2)$/.test(EINA))return;
+    else if(/\.html$/i.test(p))t="obre";
+    else return;
+    l=/pageseng|-ENG|_EN\b|help\.html$/i.test(p)||(/\/app\//.test(p)&&/^en/i.test(document.documentElement.lang))?"en":"ca";
+    n=t+"/"+EINA+(t==="codi"||t==="patrocini"?"":"-"+l);
+    window.goatcounter.count({path:n,title:n,event:true});
+  },true);
+})();
+</script>
+</body></html>
